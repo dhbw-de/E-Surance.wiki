@@ -2,4 +2,4 @@ Why? Wir lösen uns vom typischen Geschäftsmodell eines Versicherers, weil die 
 
 How? Wir konstruieren alle Prozessabläufe von Grund auf neu und maximieren mit der Nutzung von digitalen Lösungen die Effizienz.
 
-What? Wir bieten Versicherungsschutz mit günstigen Prämien und schnellen Reaktionszeiten bei allen Kundenanliegen.
+What? Wir bieten Versicherungsschutz mit günstigen Prämien und schnellen Reaktionszeiten bei allen Kundenanliegen sowie dauerhafte Transparenz über die eigenen Verträge.
