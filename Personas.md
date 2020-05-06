@@ -11,18 +11,20 @@ Bild, Name               | Demographische Daten                                 
 
 **Stories**
 
-Ingo Industrie:
+# _Ingo Industrie:_
 Als digital affiner Kunde ist es mir besonders wichtig, dass ich innerhalb von einer Stunde eine Antwort von meinem Versicherer erhalte, sodass ich mich wieder auf meine Ziele konzentrieren kann.
 
 Als zukünftiger Familienvater ist es mir besonders wichtig, dass ich die Möglichkeit erhalte, eine flexible Ansparmöglichkeit zu wählen, sodass ich über genug Geld für meine zukünftige Familie verfüge.
 
-Familie Freundlich:
+# _Familie Freundlich:_
 Als junge Eltern ist uns eine garantiert schnelle und problemlose Abwicklung der Schäden wichtig, sodass wir neben der Erziehung unseres Kindes nicht noch einen weiteren Stressfaktor haben.
 
 Als eine junge Familie sind uns günstige Prämien wichtig, sodass wir trotz ausreichender Absicherung genügend Mittel für eine attraktive Freizeitgestaltung zur Verfügung haben.
 
-_Rudi Rentner:_
+# _Rudi Rentner:_
 Als Rentner ist es mir wichtig, schnell einen Ansprechpartner zu Verfügung zu haben, sodass ich mehr Zeit für meine Enkelkinder habe.
+
+Als Großvater ist es mir wichtig, in meiner Geldanlage gut beraten zu sein, sodass ich Geld für meine Enkelkinder zurücklegen kann.
 
 
 [photo1]: https://cdn.pixabay.com/photo/2015/12/07/10/49/electrician-1080554_960_720.jpg
