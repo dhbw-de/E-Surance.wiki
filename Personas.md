@@ -14,7 +14,7 @@ Bild, Name               | Demographische Daten                                 
 
 
 [photo1]: https://cdn.pixabay.com/photo/2015/12/07/10/49/electrician-1080554_960_720.jpg
-[photo2]: https://images.pexels.com/photos/341378/pexels-photo-341378.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+[photo2]: https://cdn.pixabay.com/photo/2016/03/05/13/05/family-1237701_960_720.jpg
 [photo3]: https://images.pexels.com/photos/1757011/pexels-photo-1757011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 [photo4]: https://images.pexels.com/photos/2055231/pexels-photo-2055231.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 [photo5]: https://images.pexels.com/photos/2050976/pexels-photo-2050976.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
