@@ -9,12 +9,20 @@ Bild, Name               | Demographische Daten                                 
 ![photo][photo2] Familie Freundlich  | Claudia (Mama), Thorsten (Papa) und Sophia (Tochter), 34, 38, 3, verheiratet, gemeinsam 85000€/Jahr, Rettungsdienst und Sport-/und Fitnesskaufmann, mit digitalen Medien vertraut, nutzen Social Media Kanäle aktiv.  | Wollen eine einfache, flexible und schnelle Beratung, sind aber auch bereit zu persönlichem Kontakt wie z. B. über Videotelefonie | Gesunde und glückliche Familie, trotz ausreichender Absicherung ausreichend Geld für Reisen und Freizeitgestaltung.
 ![photo][photo3]  Rudi Rentner| 75, verwittert, 35000€/Jahr, Rentner, ehemaliger Projektleiter| Wurde von seinen Enkeln in die Technikwelt eingeführt, vertreibt sich seine Zeit damit, ist jedoch noch skeptisch | Gesundes, ruhiges Leben und verblieben Zeit mit seiner Familie nutzen, für jedes seiner Enkelkindern will er den Führerschein bezahlen und will sich in der modernen Welt versuchen
 
-#Stories
+**Stories**
 
-A a [type of user], I want [goal], so I [some reason]
+Ingo Industrie:
+Als digital affiner Kunde ist es mir besonders wichtig, dass ich innerhalb von einer Stunde eine Antwort von meinem Versicherer erhalte, sodass ich mich wieder auf meine Ziele konzentrieren kann.
 
-As a computer user, I want to backup all my files, so I don't loose any
+Als zukünftiger Familienvater ist es mir besonders wichtig, dass ich die Möglichkeit erhalte, eine flexible Ansparmöglichkeit zu wählen, sodass ich über genug Geld für meine zukünftige Familie verfüge.
 
+Familie Freundlich:
+Als junge Eltern ist uns eine garantiert schnelle und problemlose Abwicklung der Schäden wichtig, sodass wir neben der Erziehung unseres Kindes nicht noch einen weiteren Stressfaktor haben.
+
+Als eine junge Familie sind uns günstige Prämien wichtig, sodass wir trotz ausreichender Absicherung genügend Mittel für eine attraktive Freizeitgestaltung zur Verfügung haben.
+
+_Rudi Rentner:_
+Als Rentner ist es mir wichtig, schnell einen Ansprechpartner zu Verfügung zu haben, sodass ich mehr Zeit für meine Enkelkinder habe.
 
 
 [photo1]: https://cdn.pixabay.com/photo/2015/12/07/10/49/electrician-1080554_960_720.jpg
