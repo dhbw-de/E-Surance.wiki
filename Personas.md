@@ -9,19 +9,19 @@ Bild, Name               | Demographische Daten                                 
 ![photo][photo2] Familie Freundlich  | Claudia (Mama), Thorsten (Papa) und Sophia (Tochter), 34, 38, 3, verheiratet, gemeinsam 85000€/Jahr, Rettungsdienst und Sport-/und Fitnesskaufmann, mit digitalen Medien vertraut, nutzen Social Media Kanäle aktiv.  | Wollen eine einfache, flexible und schnelle Beratung, sind aber auch bereit zu persönlichem Kontakt wie z. B. über Videotelefonie | Gesunde und glückliche Familie, trotz ausreichender Absicherung ausreichend Geld für Reisen und Freizeitgestaltung.
 ![photo][photo3]  Rudi Rentner| 75, verwittert, 35000€/Jahr, Rentner, ehemaliger Projektleiter| Wurde von seinen Enkeln in die Technikwelt eingeführt, vertreibt sich seine Zeit damit, ist jedoch noch skeptisch | Gesundes, ruhiges Leben und verblieben Zeit mit seiner Familie nutzen, für jedes seiner Enkelkindern will er den Führerschein bezahlen und will sich in der modernen Welt versuchen
 
-**Stories**
+# **Stories**
 
-# _Ingo Industrie:_
+## _Ingo Industrie:_
 Als digital affiner Kunde ist es mir besonders wichtig, dass ich innerhalb von einer Stunde eine Antwort von meinem Versicherer erhalte, sodass ich mich wieder auf meine Ziele konzentrieren kann.
 
 Als zukünftiger Familienvater ist es mir besonders wichtig, dass ich die Möglichkeit erhalte, eine flexible Ansparmöglichkeit zu wählen, sodass ich über genug Geld für meine zukünftige Familie verfüge.
 
-# _Familie Freundlich:_
+## _Familie Freundlich:_
 Als junge Eltern ist uns eine garantiert schnelle und problemlose Abwicklung der Schäden wichtig, sodass wir neben der Erziehung unseres Kindes nicht noch einen weiteren Stressfaktor haben.
 
 Als eine junge Familie sind uns günstige Prämien wichtig, sodass wir trotz ausreichender Absicherung genügend Mittel für eine attraktive Freizeitgestaltung zur Verfügung haben.
 
-# _Rudi Rentner:_
+## _Rudi Rentner:_
 Als Rentner ist es mir wichtig, schnell einen Ansprechpartner zu Verfügung zu haben, sodass ich mehr Zeit für meine Enkelkinder habe.
 
 Als Großvater ist es mir wichtig, in meiner Geldanlage gut beraten zu sein, sodass ich Geld für meine Enkelkinder zurücklegen kann.
