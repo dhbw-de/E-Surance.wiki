@@ -5,18 +5,15 @@
 
 Bild, Name               | Demographische Daten                                   |   Psychographische Daten   | Bedürfnisse/Ziele
 --------------------------|------------------------------------------------|---------------------|--------------------
-![photo][photo1]  Ingo Industrie  | 28, single, Karlsruhe, 45000€/Jahr, Mitarbeiter Industrieunternehmen, Digital aktiv in Facebook, Whatsapp, Instagram, Snapchat.  | Will für seine zukünftige Familie vorsorgen, jedoch ohne persönlichen Kontakt zu Versicherungsvertretern zu haben. Dennoch ausreichend informiert werden | Geld ansparen für die Zukunft, Techniker
-![photo][photo2] Familie Freundlich  | Claudia (Mama), Thorsten (Papa) und Sophia (Tochter) 34, 38, 3, verheiratet, gemeinsam 85000€/Jahr, Rettungsdienst und Sport-/und Fitnesskaufmann, mit digitalen Medien vertraut, nutzen Social Media Kanäle aktiv.  | Wollen eine einfache, flexible und schnelle Beratung, sind aber auch bereit persönlichen Kontakt wie z. B. über Videotelefonie | Gesunde und glückliche Familie, trotz ausreichender Absicherung ausreichend Geld für Reisen und Freizeitgestaltung.
-![photo][photo3]  Raffael   | 30, Köln, Tattooartist, 40.000 € / Jahr, Instagram Influencer  | Free Spirit, Kreativität, Vegan | Sicherheit für meinen Hund Bandit & Erfahrungsaustausch mit anderen Hundehaltern
-![photo][photo4] Julia und Felix   | 30 & 32, Karlsruhe, Friseurin und Ingenieur, Insgesamt 100.000 EUR/ Jahr, Digital Natives, frisch zusammen gezogen und wollen ihre Familie mit der Hündin Sissi vergrößern. Durch ihren Friseursalon hat Julia bereits Erfahrungen mit Sozial Media und einer eigener Website gesammelt.  | Familie steht im Vordergrund und wollen Sicherheit auch in schwierigen Zeiten, Angst sich früher oder später zu trennen und sich dann um den Hund streiten zu müssen | Möchten, dass Sissi ein vollwertiges Mitglied ihrer kleinen Familie wird und sie sie überall mitnehmen können. Möchten in einigen Jahren auch ein Kind haben und wollen Sissi dabei nicht vernachlässigen
-![photo][photo5] Rosemarie    | 68, Berlin, Rentnerin, 20.000€ / Jahr, Nutzt täglich ihr Smartphone um Musik auf Spotify zu hören und Whatsapp, um mit ihren Enkeln in Kontakt zu bleiben. | Liebt die Natur und dadurch auch Tiere. Sie besitzt drei Katzen | Möchte dass die Katzen auch mit ihrem zunehmenden Alter rundum versorgt sind
+![photo][photo1]  Ingo Industrie  | 28, single, Karlsruhe, 45000€/Jahr, Mitarbeiter Industrieunternehmen, Digital aktiv in Facebook, Whatsapp, Instagram, Snapchat.  | Will für seine zukünftige Familie vorsorgen, jedoch ohne persönlichen Kontakt zu Versicherungsvertretern zu haben. Dennoch möchte er ausreichend informiert werden | Geld ansparen für die Zukunft, Techniker
+![photo][photo2] Familie Freundlich  | Claudia (Mama), Thorsten (Papa) und Sophia (Tochter), 34, 38, 3, verheiratet, gemeinsam 85000€/Jahr, Rettungsdienst und Sport-/und Fitnesskaufmann, mit digitalen Medien vertraut, nutzen Social Media Kanäle aktiv.  | Wollen eine einfache, flexible und schnelle Beratung, sind aber auch bereit zu persönlichem Kontakt wie z. B. über Videotelefonie | Gesunde und glückliche Familie, trotz ausreichender Absicherung ausreichend Geld für Reisen und Freizeitgestaltung.
+![photo][photo3]  Heinz Henkel| 75, verwittert, 35000€/Jahr, Rentner, ehemaliger Projektleiter| Wurde von seinen Enkeln in die Technikwelt eingeführt, vertreibt sich seine Zeit damit, ist jedoch noch skeptisch | Gesundes, ruhiges Leben und verblieben Zeit mit seiner Familie nutzen, für jedes seiner Enkelkindern will er den Führerschein bezahlen und will sich in der modernen Welt versuchen
 
 
 
 [photo1]: https://cdn.pixabay.com/photo/2015/12/07/10/49/electrician-1080554_960_720.jpg
 [photo2]: https://cdn.pixabay.com/photo/2016/03/05/13/05/family-1237701_960_720.jpg
-[photo3]: https://images.pexels.com/photos/1757011/pexels-photo-1757011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-[photo4]: https://images.pexels.com/photos/2055231/pexels-photo-2055231.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
-[photo5]: https://images.pexels.com/photos/2050976/pexels-photo-2050976.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+[photo3]: https://cdn.pixabay.com/photo/2017/01/06/10/14/portrait-1957382_960_720.jpg
+
 
 
