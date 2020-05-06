@@ -13,7 +13,7 @@ Bild, Name               | Demographische Daten                                 
 
 
 
-[photo1]: https://images.pexels.com/photos/2188791/pexels-photo-2188791.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
+[photo1]: https://pixabay.com/de/photos/elektriker-elektro-strom-1080554/
 [photo2]: https://images.pexels.com/photos/341378/pexels-photo-341378.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 [photo3]: https://images.pexels.com/photos/1757011/pexels-photo-1757011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
 [photo4]: https://images.pexels.com/photos/2055231/pexels-photo-2055231.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940
