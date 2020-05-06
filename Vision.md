@@ -1,5 +1,5 @@
-Why? Wir wollen das Beste für Ihr Tier
+Why? Wir lösen uns vom typischen Geschäftsmodell eines Versicherers, weil die Versicherer nicht schnell genug auf die Anliegen der Kunden eingehen.
 
-How? Wir überzeugen durch starke Partner und eine große Community.
+How? Wir maximieren bei jedem Prozess die Effizienz.
 
-What? Wir bieten Ihnen eine innovative Rund-um-Sorglosversicherung für Sie und Ihren Vierbeiner. Einzigartig, flexibel und maßgeschneidert. Von Tierliebhabern für Tierliebhaber.
+What? Wir bieten Versicherungsschutz mit günstigen Prämien und schnellen Reaktionszeiten bei allen Kundenanliegen.
