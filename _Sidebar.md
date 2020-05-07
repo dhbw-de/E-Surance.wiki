@@ -1,2 +1,2 @@
 ## [[Vision]]
-## [[Personas]]
+## [[Personas + Stories]]
